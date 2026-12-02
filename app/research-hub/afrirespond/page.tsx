@@ -29,7 +29,7 @@ export default function AfriRespondPage() {
           </article>
           <article className="card" id="participants">
             <h2>For participants</h2>
-            <p>During the pilot, access is limited to the site owner. When recruitment opens, you’ll be able to review study information, check eligibility and decide whether to take part.</p>
+            <p>During the pilot, access is limited to invited Datalog accounts. When recruitment opens, you’ll be able to review study information, check eligibility and decide whether to take part.</p>
           </article>
         </div>
       </section>
@@ -37,7 +37,7 @@ export default function AfriRespondPage() {
         <div className="container">
           <h2>Pilot workspace</h2>
           <p>Use the authorised account to open AfriRespond and review the study workflow.</p>
-          <a className="btn dark" href="https://afrirespond-research.datalog33.chatgpt.site">Open private pilot</a>
+          <Link className="btn dark" href="/research-hub/afrirespond/workspace">Open pilot workspace</Link>
         </div>
       </section>
     </main>
